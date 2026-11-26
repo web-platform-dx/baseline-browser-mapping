@@ -1175,6 +1175,12 @@
           "engine_version": "123",
           "status": "unknown",
           "release_date": "2026-10-23"
+        },
+        "19.3": {
+          "engine": "Blink",
+          "engine_version": "123",
+          "status": "unknown",
+          "release_date": "2026-11-26"
         }
       }
     },
@@ -4055,5 +4061,5 @@
       }
     }
   },
-  "lastUpdated": "2026-11-16T23:14:47.251Z"
+  "lastUpdated": "2026-11-26T22:50:44.061Z"
 }
