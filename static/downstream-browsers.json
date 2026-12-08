@@ -736,6 +736,12 @@
           "engine_version": "154",
           "status": "unknown",
           "release_date": "2026-11-11"
+        },
+        "26.12": {
+          "engine": "Blink",
+          "engine_version": "156",
+          "status": "unknown",
+          "release_date": "2026-12-07"
         }
       }
     },
@@ -4073,5 +4079,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-03T16:20:35.105Z"
+  "lastUpdated": "2026-12-08T03:22:36.413Z"
 }
