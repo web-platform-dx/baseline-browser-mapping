@@ -31,10 +31,12 @@ If you're building a tool that uses this module, consider suppressing the warnin
 
 If you're implementing `baseline-browser-mapping` directly, you should add a script to your `package.json` to update `baseline-browser-mapping` and use it as part of your build process to ensure your data is as up to date as possible. For example, if you are using NPM for package management:
 
-```javascript
-"scripts": [
-  "refresh-baseline-browser-mapping": "npm i baseline-browser-mapping@latest -D"
-]
+```json
+{
+  "scripts": {
+    "refresh-baseline-browser-mapping": "npm i baseline-browser-mapping@latest -D"
+  }
+}
 ```
 
 If you want to ensure [reproducible builds](https://www.wikiwand.com/en/articles/Reproducible_builds), we strongly recommend using the `widelyAvailableOnDate` option to fix the Widely available date on a per build basis to ensure dependent tools provide the same output and you do not produce data staleness warnings. If you are using [`browserslist`](https://github.com/browserslist/browserslist) to target Baseline Widely available, consider automatically updating your `browserslist` configuration in `package.json` or `.browserslistrc` to `baseline widely available on {YYYY-MM-DD}` as part of your build process to ensure the same or sufficiently similar list of minimum browsers is reproduced for historical builds.
